@@ -5,3 +5,4 @@ Neste repositório estarão localizados os códigos desenvolvidos durante as aul
  - Variáveis
  - Condicionais
  - Funções
+ - Operador ternário
