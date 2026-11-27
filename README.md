@@ -6,3 +6,9 @@ Neste repositório estarão localizados os códigos desenvolvidos durante as aul
  - Condicionais
  - Funções
  - Operador ternário
+
+<strong>  
+<br>
+ 
+<h1>Status do curso</h1>
+✅​ Concluído
